@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@keyframes worm-walk {
+  0% {
+    transform: translate(0, 0) scaleX(-1);
+  }
+  10% {
+    transform: translate(10px, -6px) scaleX(-1);
+  }
+  20% {
+    transform: translate(20px, 0) scaleX(-1);
+  }
+
+  40% {
+    transform: translate(40px, 0) scaleX(-1);
+  }
+
+  /* flip direction */
+  50% {
+    transform: translate(40px, 0) scaleX(1);
+  }
+
+  60% {
+    transform: translate(30px, -6px) scaleX(1);
+  }
+  70% {
+    transform: translate(20px, 0) scaleX(1);
+  }
+
+  90% {
+    transform: translate(0, 0) scaleX(1);
+  }
+
+  /* flip back */
+  100% {
+    transform: translate(0, 0) scaleX(-1);
+  }
+}
+
+.worm-walk {
+  animation: worm-walk 2s ease-in-out infinite;
+}
